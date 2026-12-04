@@ -1,0 +1,6 @@
+{
+  "name": "CricHub",
+  "description": "Premium Cricket Live Score and Cricket Hub Android App",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
